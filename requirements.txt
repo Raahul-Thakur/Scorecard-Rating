@@ -1,0 +1,12 @@
+pandas
+numpy
+scikit-learn
+streamlit
+matplotlib
+xgboost
+shap
+pytest
+# Optional high-performance challengers:
+# lightgbm
+# catboost
+# optuna

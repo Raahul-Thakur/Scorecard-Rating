@@ -1,0 +1,8 @@
+feature,type,psi,flag
+account_age_months,numeric,2.4361919049156073,SEVERE
+payment_delay_days,numeric,0.9936802090566588,SEVERE
+credit_utilization,numeric,0.12627002341743565,MODERATE
+employment_type,categorical,0.11373770253666318,MODERATE
+num_complaints,numeric,0.07680068725741725,OK
+monthly_income,numeric,0.05815990610177556,OK
+region,categorical,0.028916073461545077,OK

@@ -1,0 +1,2 @@
+model,auc,ks,pr_auc,brier,calibration_error,calibrated_auc,calibrated_ks,training_time_sec,interpretable,production_candidate,best_predictive_model,best_interpretable_model,recommended_production_candidate
+Logistic Regression Scorecard,0.6800196206671026,0.3400915631131458,0.17856488522533648,0.06711324103051287,0.04221756417679249,0.677812295618051,0.35448005232177887,0.08313679999992019,True,True,True,True,True
